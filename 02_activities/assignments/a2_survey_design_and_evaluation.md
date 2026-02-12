@@ -40,27 +40,33 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `2 `
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+This survey is designed to better understand what voters care about, what concerns them, and what they expect from our party and its leader in the month before the federal election. The results will help us identify the key policy issues, leadership qualities, and campaign messages that are most important for keeping our supporters engaged and persuading undecided voters. These insights will be used to shape and strengthen our final campaign strategy and communication
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target Population: All eligible voters in the country who are able to vote in the upcoming federal election.
+
+Sampling Frame: A comprehensive and up-to-date list or database of eligible voters from which the sample will be drawn (for example, a national voter registry, electoral roll, or a reputable survey panel that reflects the voting population).
+
+Sampling Units: Individual eligible voters selected from the sampling frame. If a multi-stage approach is used, households may be selected first, followed by individual voters within those households.
+
+Observational Units: The individual voters who complete the survey and provide responses. Each respondent represents one observational unit in the analysis.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
+1. How likely are you to vote in the upcoming federal election?
+2. What issue is most important in deciding your vote?
+3. How satisfied are you with the current direction of the country?
+4. How would you rate our party’s performance on the issue most important to you?
+5. Which leadership quality matters most to you when choosing a candidate?
+6. How favorable is your overall opinion of our party’s leader?
+7. What campaign message resonates most with you?
 8. write your question here... (optional)
 9. write your question here... (optional)
 10. write your question here... (optional)
@@ -71,7 +77,41 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sampling Design
+A cross-sectional survey using a stratified sampling approach. The sample will be divided by key demographic variables (e.g., region, age group, and gender) to ensure proportional representation of the voting population.
+
+2. Sample Size
+The planned sample will include approximately 1,500 completed responses. This size provides adequate statistical power to analyze overall trends and key subgroups such as undecided voters.
+
+3. Target Population
+All eligible voters aged 18 years and older residing in private households within the country at the time of the survey.
+
+4. Sampling Frame
+A national database of eligible voters and/or a professionally managed survey panel designed to reflect the demographic composition of the electorate.
+
+5. Modes of Data Collection
+Data will be collected primarily through an online questionnaire, supplemented by telephone interviews where necessary to improve representation among populations with lower internet access.
+
+6. Data Collection Period
+The survey will be administered over a two-week period approximately one month prior to the federal election.
+
+7. Response Rate
+The response rate will be calculated as the proportion of completed surveys among all eligible individuals invited to participate. Follow-up reminders will be used to improve participation.
+
+8. Weighting Procedures
+Post-stratification weights will be applied to align the final sample with known population benchmarks (e.g., age, gender, region, education). Weighting adjusts for unequal probabilities of selection and differential response patterns.
+
+9. Data Preparation and Processing
+Survey responses will be reviewed for completeness, coded where necessary, and entered into statistical software for analysis. Quality checks will be performed to detect inconsistencies or duplicate entries.
+
+10. Treatment of Missing Data
+Missing responses will be evaluated to determine patterns. Where appropriate, imputation methods such as donor-based or statistical substitution techniques may be applied to minimize bias.
+
+11. Potential Sources of Error
+Possible errors include sampling variability, coverage gaps, measurement error from question wording, non-response bias, and processing errors during data handling.
+
+12. Limitations
+As a cross-sectional survey, results represent opinions at a single point in time and may shift before election day. Additionally, self-reported voting intentions may not perfectly predict actual voting behavior.
 ```
 
 ## Rubric
